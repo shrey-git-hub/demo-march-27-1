@@ -1,0 +1,7 @@
+from fastapi import FastAPI
+
+app = FastAPI(
+  title = "Notes API",
+  version = "1.0.0",
+  description = "A simple API for creating, reading, updating, and deleting notes."
+)
